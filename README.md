@@ -381,7 +381,7 @@ Kết quả nổi bật:
 - **P01** (một laptop i5-12500H): ở 50 client đồng thời, p95 độ trễ 75 ms, 0% lỗi hệ thống, 0 vi phạm bất biến
   (không tài xế nào có 2 chuyến, không chuyến nào bị thu 2 lần).
 
-Chi tiết kết quả và phân tích: chương 5 của [báo cáo](docs/report.pdf).
+Chi tiết kết quả và phân tích: mục 4.3–4.4 của [báo cáo](docs/report.pdf).
 
 ## 8. Cấu trúc repository
 
@@ -426,4 +426,4 @@ Chi tiết kết quả và phân tích: chương 5 của [báo cáo](docs/report
 - Thông báo lấy bằng polling, chưa đẩy qua WebSocket/SSE.
 - Chỉ triển khai và đo trên một máy.
 
-Hướng phát triển chi tiết: phần Kết luận của [báo cáo](docs/report.pdf).
+Hướng phát triển chi tiết: Bảng 21, phần "Hạn chế và hướng phát triển" của [báo cáo](docs/report.pdf).
